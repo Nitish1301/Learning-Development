@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms(input,labeliing of input,checkbox , radio(for one right opyion),textarea(for write about yourself) ,select(choose option) ,submi tand reset)</title>
+</head>
+<body>
+    <h2>i learn today about forms (2.12.24)</h2>
+    <!-- backened.php =  is a file in my computer which work in backened and work on the basis of input data abhi jo aage ham input denge -->
+    <!-- division (div)=  is only for arranging -->
+     <!-- input(type and name) = input ke andar jo website me liya jayega by the user wo denge like user se uska name puch rahe to text ke form me puchenge na so in type of input we type text -->
+      <!-- name = aur input ke andar name me jo likhate hai wo (backened) file ko samajhane ye usme aisi file hoto hogi uske liye hoti hai -->
+       <!-- label =  Aur mainly label kaam hota hai ham name(KISI BHI) heading me click karenge to waha automatic dabbe me likhne ko bhej dega.id ka kaam label me hota hai heading like name  -->
+        <!-- label me for ke andar id me jo likha hoga wo aayega heading bich me aayegi -->
+      <form action="backened.php">
+        <label for="name">Name</label>  <!--aise hi sab me levelling kar sakte hai ki heading me click kare automatic dabbe me likhe ko bhej dega  -->
+    <div>
+        <input type="text" name="myname" id="name">
+    </div>
+    <br>
+    <label for="role">Role</label>
+    <div>
+        <input type="text" name="myrole" id="role">
+    </div>
+    <br>
+    <div>
+       Email: <input type="email" name="myemail">
+    </div>
+    <br>
+    <!-- if we writ input:date then it auto suggest and in my website date are enter -->
+    <div>
+        date: <input type="date" name="mydate">
+    </div>
+    <br>
+    <div>
+        number: <input type="number" name="mynumber">
+    </div>
+    <br>
+    <div>
+        Are you eligible: <input type="checkbox" name="myeligibility">
+    </div>
+    <br>
+    <!-- doo male aur female me ek hi backened file name hai my gender aur due to radio so ek hi box me click ho paega (male or female) radio nahi hota to dono box me click ho jata-->
+    <div>
+        Gender: male <input type="radio" name="myGender"> female <input type="radio" name="myGender"> other <input type="radio" name="myGender">
+    </div>
+    <br>
+    <!-- agar kuch bhi chaiye to usi se related ek do word type kar do wo khud hi suggest karega jaise yaha mujhe text likhne wala dabba chaiye the maine text type kiya usne khud se hi suggest kar diya -->
+     <!-- rows aur column ko bhi customize kar sakte hai -->
+    <div>
+       write about yourself:<br> <textarea name="mytext" id="" cols="30" rows="10"></textarea>
+    </div>
+    <!-- for submit button(we see in lot of website) we enter submit in input -->
+     <!-- we write input:submit and click enter -->
+    <div>
+         <input type="submit" value="submit now">
+         <input type="reset" value="reset now">  
+         <!-- reset now use for agar kuch galat daal diya ho to usko hatane ke liye -->
+    </div>
+    <br>
+    <!-- select and option = select for selection and option for choosen -->
+    <div>
+        <label for="car">Car</label>
+        <select name="mycar" id="car">
+            <option value="indica">indica</option>
+            <option value="dzire">dzire</option>
+        </select>
+    </div>
+</form>
+</body>
+</html>

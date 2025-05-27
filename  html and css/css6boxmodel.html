@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+    <style>
+        /* div{
+            /* background color sirf padding content ke andar aayega */
+            /* background-color: brown; */
+            /* padding means content ke surround space */
+            /* isme top aur bottom 25px ho jayega aur left right 20 px ho jaega */
+            /* padding: 35px 30px; */
+            /* borber me colour denge tabhi to dikhega na */
+            /* border: 25px solid blue; */
+            /* margin means line se borber aur apadding ki charo taraf se ek barabar durii */
+            /* margin is colourless */
+            /* margin: 25px 20px; */
+            /* isme top aur bottom 25px ho jayega aur left right 20 px ho jaega */
+            /* height aur width nhi de sakte hai */
+         */
+
+        .box1{
+            /* margin: 25px 20px 20px 25px; */
+            /* or */
+            margin-top: 25px;
+            margin-right: 20px;
+            margin-bottom: 20px;
+            margin-left: 25px;
+        }
+        /* yaha margin hai box 1 me main parent wrapper ke clour se wah colour ho gaya kyuki margin colourless hota hai */
+        .box2{
+            /* padding: 25px 20px 20px 25px; */
+            /* or */
+             padding-top: 25px;
+             padding-right: 20px;
+             padding-bottom: 20px;
+             padding-left: 25px;
+        }
+    .solid{
+        border-style: solid;
+        border-top-width: 20px;
+        border-bottom-width: 20px;
+        border-color: antiquewhite;
+        /* border-radius: 4px 100px 6px 20px; */
+        border: solid 8px black;
+    }
+    .mixup{
+        border-top-style: dashed;
+        border-bottom-style: dotted;
+        border-right-style: solid;
+        border-left-style: inset;
+    }
+    .offset{
+        margin: 3rem;
+        outline-style: solid;
+        outline-offset: 10px;
+        outline-color: bisque;
+        border-style: solid;
+    }
+    </style>
+</head>
+<body>
+    <div id="1">
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestiae totam aliquam nobis magnam, incidunt laudantium dolores repudiandae alias omnis porro sunt officia non illum sequi, vero maxime saepe ipsam reiciendis facilis rem harum inventore doloribus ducimus! Ducimus commodi dicta voluptas assumenda asperiores, odio quo tempore aspernatur, incidunt cupiditate magnam nam suscipit ad voluptatem? Expedita, ducimus quis? Alias quia officia veniam hic sunt eius atque! A quis sed maiores voluptates unde aliquid, nisi sit, dolore sapiente labore natus repellat corrupti maxime reprehenderit earum. Quasi quod dignissimos libero ipsum tempora facere, assumenda cupiditate officiis, doloribus nihil id, saepe repellendus cumque! Excepturi, magnam.</p>
+    </div>
+    <div class="wrapper">
+       <div class="box1">MARGIN</div>
+       <div class="box2">PADDING</div>
+    </div>
+    <div class="solid">kuch bhi</div>
+    <div class="mixup">kuch nhi</div>
+    <body>
+        <div class="offset">dusara</div>
+    </body>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Hover Zoom Effect</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f4f4f4;
+      margin: 0;
+    }
+
+    .image-container {
+      overflow: hidden; /* Hide the edges when the image zooms */
+      border-radius: 15px;
+      width: 300px;
+      height: 200px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .image-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease-in-out; /* Smooth zoom effect */
+    }
+
+    .image-container:hover img {
+      transform: scale(1.1); /* Slight zoom on hover */
+    }
+
+    .image-container:hover {
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* Enhanced shadow for aesthetics */
+      transform: translateY(-5px); /* Subtle lift on hover */
+    }
+  </style>
+</head>
+<body>
+  <div class="image-container">
+    <img src="img.jpg" alt="Hover to Zoom">
+  </div>
+</body>
+</html>
+
+       

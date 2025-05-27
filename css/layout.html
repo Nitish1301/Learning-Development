@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <!-- CSS Layout
+
+        Layout Techniques
+
+            Normal Layout
+            Float Layout
+            Flex Layout
+            Grid Layout (flex aur grid ki baat aage hogi)-->
+          <style>
+            h3,p,li{
+
+                background-color: brown;
+                color: white;
+                border: solid 8px yellow;
+                padding: 5px;
+            }
+            .item{
+                /* by the use of display sab inline ho jayenge ya alag alag ho jayenge bahut roperties hai */
+                display: inline-block; 
+                background-color: brown;
+                color: white;
+                border: solid 8px yellow;
+                padding: 5px;
+            }
+            .item2{
+                /* due to upar wala display height kaam nhi karegi */
+                /* agar inline block use karenge to height show hogi */
+                height: 100px;
+            }
+            img{
+                /* display: none; */
+                /* display none se img nahi dikh rahi aur apna space bhi nhi le rahi */
+                /* opacity: 0; */
+                /* opacity zero se img nahi dikh rahi lekin apna space le rahi */
+                /* or */
+                visibility: hidden;
+                /* same work as zero opacity */
+            }
+            
+        </style>
+ </head> 
+<body>
+    <h3>Normal layout</h3>
+    <p>
+        element are placed in the order in which they appear in the html document 
+        ,and their position are determined by their default positioning properties.
+    </p>
+    <ol>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ol>
+    <div>
+        <div class="item1 item">item 1</div>
+        <div class="item2 item">item 2</div>
+        <div class="item3 item">item 3</div>
+    </div>
+
+    <h1>Lorem ipsum dolor sit.</h1>
+    <p>text before image</p>
+    <img src="img.jpg" alt="image not found" width="500px">
+    <p>text after image</p>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>relative and absolute unit</title>
+    <style>
+        /* 1em = parent fontsize means 50px */
+         /* 2em = parent font size 2*50=100px */
+        body{
+            font-size: 50px;
+        }
+        .emm{
+            font-size: em;
+        }
+        /* parent element means jiske andar kuch ho jaise yaha div ke andar uska child doosara div tha to pahla div uska parent hua aur dusara div uska child  */
+        /* aur 1em means 1 times the size of current parent font */
+        .parent{
+            font-size: 50px;
+        }
+        .em{
+            font-size: 1em ;
+        }
+        /* rem tag change according to html tag means html is the root of rem */
+        html{
+            font-size: 25px;
+        }
+        /* aur 1 rem = 2.5*real size of html font */
+        .rem{
+            font-size: 1rem;
+        }
+
+        /* and other type of relative unit are:
+        3.vw: Relative to 1% of the width of the browser window
+        4.vh:Relative to 1% of the height of the browser window
+        5.vmin: 1% of the browser window smaller dimension
+        6.vmax:1% of the browser window larger dimension
+        */
+
+        /* absolute unit in css are:
+        1.px(imp);pixel(1px=1/96th mof 1inch)
+        2.cm:1cm = 96px/2.54
+        3.mm:millimeter
+        4.in:inches(1inch=96px=2.54cm)
+        5.pt:points(1pt=1/72 of 1 inch)
+        6.pc;picas(1pc 12pt)
+         */
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="em">
+            <p>em is relative unit which change according to its parent (half)</p>
+        </div>
+    </div>
+    <div class="notparent">mere andar koi child nhi(means koi dusara div nahi)</div>
+    <div class="emm">mai kisi ka child nahi .to mai body ka child hua jab koi kisi ka nahi hota to wah body ka ho jata hai</div>
+    <div class="rem">font size;1rem</div>
+</body>
+</html>

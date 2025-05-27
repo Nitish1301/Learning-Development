@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--Positioning Techniques
+
+           Static Positioning
+           Relative Positioning
+           Absolute Positioning
+           Fixed Positioning
+           Sticky Positioning-->
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+         height: 100vh;
+         width: 100vw;
+         background-color: gray;
+         border: 6px solid black;
+
+        }
+        /* Ball styling */
+.ball {
+  width: 50px;               /* Ball's width */
+  height: 50px;              /* Ball's height */
+  background-color: red;     /* Ball's color */
+  border-radius: 50%;        /* Make it circular */
+  position: absolute;        /* Position it at the bottom */
+  bottom: 0;                 /* Start at the bottom */
+  animation: bounce 2s infinite ease-in-out; /* Animation applied here */
+}
+
+/* Keyframes define how the ball moves */
+@keyframes bounce {
+  /* 0% { transform: translateY(0); }      /* Ball at the bottom */
+  /*50% { transform: translateY(-200px); } /* Ball goes up */
+  /*100% { transform: translateY(0); }    /* Ball returns to the bottom */
+  /*0%, 100% { transform: scale(1); }  /* Original size */
+  /*50% { transform: scale(1.5); }    /* Enlarged */
+  0% { transform: translateX(0) scale(1) rotate(0deg); }
+  50% { transform: translateX(100px) scale(1.5) rotate(180deg); }
+  100% { transform: translateX(0) scale(1) rotate(360deg); }
+} 
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="ball box1">
+
+        </div>
+        <div class="box box2">
+
+        </div>
+        <div class="box box3">
+
+        </div>
+    </div>
+</body>
+</html>

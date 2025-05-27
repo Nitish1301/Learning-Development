@@ -1,0 +1,65 @@
+/* h1{
+    /* it link with w3school3quotation.html */
+    /* ham khud ki html file bana ke usme bhi css perform kar sakte hai */
+     /* color: rgb(24, 139, 101);
+    font-size: 200%;
+}  */ 
+
+/* 2 (class selector class aleways select from .)*/
+/* class selector by (.[classname]) */
+/* .special{
+color: greenyellow;
+font-weight: bold; 
+ } 
+this is for all class 
+*/
+
+/* 3 */
+/* for particular one or two class */
+/* span.special,li.special{
+    border: black;
+    font-weight: bold;
+} */
+
+/* 3.1 */ 
+/* yaha se p ke andar ek particular span me class dwara element select kar rahe */
+/* body h1+p .special{
+    color: black;
+    font-size: 200%;
+    background-color: blueviolet;
+} */
+
+/* 4 */
+/* for just baad aane wale ko kaise select kare */
+/* agar h1+p kiya hai to jab p h1 ke just baad hoga tabhi select hoga */
+/* h1+p{
+    color: blue;
+    font-size: 200%;
+} */
+
+/* 5 (pseudo class code)*/
+/* hover means mouse dot uss mention word ke pass le jana */
+/* a:hover{
+    color: green;
+    text-decoration: none;
+} */
+
+/* 6(id selector by[#idname]) */
+/* #nittu{
+    color: greenyellow;
+    border-radius: 50px;
+} */
+
+/* 7 attribute selector */
+/* ol{
+    li[class="a"]{
+color: blueviolet;
+font-size: 300%;
+}
+} */
+
+/* 8 everything seletor by(*) */
+*{
+    font-size: 100px;
+    background-color: brown;
+}

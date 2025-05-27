@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css intro and priority</title>
+    <!-- #priority order
+    1.inline css(means usii line me css ka style diya gaya ho)
+    2or3. interal and external css(isme jo jis order me likha hoga uski priority jada hogi)-->
+    <style>
+      h1{
+        color: blue;
+      }
+    </style>
+    <!-- yaha link se jo style denge wo external css hoga -->
+     <link rel="stylesheet" href="cssintro.css">
+     <!-- niche inline hai to external dikhayi nhi dega kyuki internal ki priority jada hai -->
+</head>
+<body>
+    <!-- yaha h1 me jo style denge wo inline css hoga -->
+    <h1 style="color: brown;">hello world</h1>
+</body>
+</html>

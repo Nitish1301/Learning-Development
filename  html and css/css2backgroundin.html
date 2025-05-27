@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>background in css</title>
+    <style>
+     /* agar ek jagah span hota sirf span likhate par do jagah hai to pahle usko direction denge p ke through */
+     p{
+     span{
+            color: khaki;   
+     }
+    }
+    /* backround image */
+    .background{
+        background-image: url("img.jpg");
+        /* background repeat se image apne hisaab se set kar sakte hai */
+        background-repeat: no-repeat;
+        background-size: 400px;
+        /* background attachment ke sath hamari image ke andar jo text hoga wo scroll ya fixed rahega */
+        /* fixe me image ek jagah fixed ho jaegi */
+        /* background-attachment: fixed ; */
+        background-attachment: scroll ;
+        /* position in centre ,top,bottom kahi bhi ho sakti hai */
+        background-position: center;
+        height: 700px;
+        width: 700px;
+    }
+    </style>
+</head>
+<body>
+    <div class="background">
+        <h1>this is heading</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt doloremque nisi sequi sint quas eos maiores hic repudiandae velit unde. Iste placeat doloribus nihil, vero minima maxime neque rerum optio.</p>
+     </div>
+     <p>this is paragraph <span>span element</span></p>
+    <h2>this is h2 heading <span>span 2 element</span></h2>
+</body>
+</html>

@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100%;
+}
+.main{
+    width: 100vw;
+    height: 100vh;
+    overflow-x: hidden;
+    /* background-color: blue; */
+    
+}
+.center{
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%,-50%);
+    width: 200px;
+    height: 300px;
+    border: 2px solid black;
+    background-color: aqua;
+}

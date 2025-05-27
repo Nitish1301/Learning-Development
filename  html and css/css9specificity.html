@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>specificity</title>
+    <style>
+        /* specificity means style ka order matlab kabhi same ya usse related aa gaya to kiski priority jadda hogi wah specificity decide karega */
+       .favourite{
+        color: red;
+        font-size: 10px;
+       }
+       .favourite{
+        color: blue;
+        font-size: 50px;
+       }
+       /* last ya baaad wale ki priority jaada hoti hai */
+    </style>
+</head>
+<body>
+    <ol id="number1">
+        <li>list1</li>
+        <!-- aur agar direct ham style ussi me de de to uski specificity sabse jaada hogi fir upar wale style ki priority nahi hogi-->
+        <li class="favourite" style="color: brown;">list2</li>
+        <li>list3</li>
+    </ol>
+</body>
+</html>

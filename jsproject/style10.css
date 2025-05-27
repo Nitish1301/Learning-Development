@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #ffffff;
+}
+body{
+    height: 100vh;
+    background-color: #212121;
+}
+.container{
+   
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   overflow: hidden;
+}
+.clock{
+    position: relative;
+    margin-top: 13%;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.9);
+
+}
+.clock span{
+    text-align: center;
+    position: absolute;
+    inset: 12px;
+    transform: rotate(calc(30deg * var(--i)));
+}
+.clock span b{
+    transform: rotate(calc(-30deg * var(--i)));
+    display: inline-block;
+}
