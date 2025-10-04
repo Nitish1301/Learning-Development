@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input::-webkit-inner-spin-button,::-webkit-outer-spin-button{
+            -webkit-appearance: none;
+           
+        }
+        /* through this css style we remove up and down button that are inside input box */
+        input{
+            font-size: 1.4rem;
+            padding: 0.3rem;
+        }
+        body{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Telephone Formater</h1>
+    <form>
+        <input type="text" maxlength="16" placeholder="Phone Number">
+    </form>
+    <h3>+(123) - 2375826</h3>
+    <script src="TelephoneFormater.js"></script>
+</body>
+</html>

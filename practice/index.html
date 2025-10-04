@@ -1,29 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Event Portal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .hero {
+      background: url("https://via.placeholder.com/1200x400.png?text=College+Events") no-repeat center;
+      background-size: cover;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px #000;
+    }
+    .footer {
+      background: #212529;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+  </style>
 </head>
 <body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
-        <div class="item item1">1</div>
-        <div class="item item2">2</div>
-        <div class="item item3">3</div>
-        <div class="item item4">4</div>
-        <div class="item item5">5</div>
-        <div class="item item6">6</div>
-        <div class="item item7"></div>
-        <div class="item item8">8</div>
-        <div class="item item9">9</div>
-        <div class="item item10">10</div>
-        <div class="item item11">11</div>
-        <div class="item item12"></div>
-        <div class="item item13">13</div>
-        <div class="item item14">14</div>
-    <script src="index.js"></script>
-     
+      <a class="navbar-brand" href="index.html">College Event Portal</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
     </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>Welcome to College Event Portal 🎉</h1>
+    <p>Stay updated with all the upcoming events in your college</p>
+    <a href="#events" class="btn btn-primary btn-lg">View Events</a>
+  </div>
+
+  <!-- Upcoming Events -->
+  <div class="container my-5" id="events">
+    <h2 class="mb-4 text-center">Upcoming Events</h2>
+    <div class="row">
+
+      <!-- Event Card 1 -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm">
+          <img src="https://via.placeholder.com/400x200.png?text=AI+Workshop" class="card-img-top" alt="AI Workshop">
+          <div class="card-body">
+            <h5 class="card-title">AI Workshop</h5>
+            <p class="card-text">📅 10 Oct 2025 | 📍 Auditorium</p>
+            <p class="card-text">Learn the basics of Artificial Intelligence with hands-on practice.</p>
+            <a href="event.html" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event Card 2 -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm">
+          <img src="https://via.placeholder.com/400x200.png?text=Cultural+Fest" class="card-img-top" alt="Cultural Fest">
+          <div class="card-body">
+            <h5 class="card-title">Cultural Fest</h5>
+            <p class="card-text">📅 15 Oct 2025 | 📍 Main Ground</p>
+            <p class="card-text">Enjoy music, dance, and cultural performances with your friends.</p>
+            <a href="event.html" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event Card 3 -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm">
+          <img src="https://via.placeholder.com/400x200.png?text=Hackathon" class="card-img-top" alt="Hackathon">
+          <div class="card-body">
+            <h5 class="card-title">Hackathon</h5>
+            <p class="card-text">📅 20 Oct 2025 | 📍 Lab Block</p>
+            <p class="card-text">Join the 24-hour hackathon and showcase your coding skills.</p>
+            <a href="event.html" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>©️ 2025 College Event Portal | Contact: event@college.com</p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

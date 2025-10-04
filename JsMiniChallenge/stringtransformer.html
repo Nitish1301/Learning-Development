@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+             width: 100vw;
+            height: 100vh;
+            background-color: dimgray;
+            display: flex;
+            flex-direction: column;
+            /* justify-content: center; */
+            align-items: center;
+            gap:10px;
+            overflow: hidden;
+        }
+        div{
+            display: flex;
+            flex-direction: column;
+            width: 70%;
+            gap: 5px;
+        }
+        input{
+            width: 70vw;
+           font-size: 1.5rem;
+           padding: 0.3rem;
+           font-weight: 400;
+        }
+        fieldset h2{
+            color: #fff;
+            font-weight: 400;
+            font-size: 1.3rem;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <input type="text">
+    </form>
+    <div>
+        <fieldset>
+            <legend>Lower Case</legend>
+            <h2 class="heading1"></h2>
+        </fieldset>
+        <fieldset>
+            <legend>Upper Case</legend>
+            <h2 class="heading2"></h2>
+        </fieldset>
+        <fieldset>
+            <legend>Camel Case</legend>
+            <h2 class="heading3"></h2>
+        </fieldset>
+        <fieldset>
+            <legend>Pascal Case</legend>
+            <h2 class="heading4"></h2>
+        </fieldset>
+        <fieldset>
+            <legend>Snake Case</legend>
+            <h2 class="heading5"></h2>
+        </fieldset>
+        <fieldset>
+            <legend>Kebab Case</legend>
+            <h2 class="heading6"></h2>
+        </fieldset>
+        <fieldset>
+            <legend>Trim</legend>
+            <h2 class="heading7"></h2>
+        </fieldset>
+    </div>
+    <script src="stringtransfromer.js"></script>
+</body>
+</html>

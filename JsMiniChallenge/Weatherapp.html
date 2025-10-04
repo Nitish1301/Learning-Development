@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+    <style>
+
+        body{
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+           
+        }
+        .container{
+            width: 30rem;
+            min-height: 12rem;
+           background: linear-gradient(135deg, #00feba, #5b548a);
+           border-radius: 20px;
+           display: flex;
+           /* justify-content: center; */
+           align-items: center;
+           flex-direction: column;
+
+        }
+        .card1,.card2{
+            width: 27rem;
+         
+        }
+        h1{
+            font-size: 1.6rem;
+            font-weight: 900;
+            text-align: center;
+        }
+        .card1{
+            display: flex;
+            flex-direction: column;
+         justify-content: start;
+         align-items: center;
+         margin-top: 1.3rem;
+
+        }
+        .child-cart1{
+            display: flex;
+            justify-content: space-evenly;
+            gap: 2rem;
+        }
+       input{
+        border: none;
+        padding: 1rem;
+        padding-left: 1.3rem;
+         padding-right: 1.3rem;
+        border-radius: 2rem;
+        font-size: 1.5rem;
+       }
+       .fa-magnifying-glass{
+        width: 3.5rem;
+        height: 3.5rem;
+        border-radius: 50%;
+        background-color: #fff;
+        font-size: 2rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       }
+       .card2{
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        
+        align-items: center;
+        margin-top: 2.4rem;
+        margin-bottom: 2rem;
+        
+       }
+       .cart211 img{
+        margin-top: 2rem;
+        width: 6rem;
+        height: 6rem;
+       
+       }
+       .cloud-img{
+        width: 12rem;
+        height: 12rem;
+        margin-left: 7.3rem;
+       }
+       .child-cart2{
+        width: 85%;
+        display: flex;
+        justify-content: space-between;
+
+       }
+       .cart21{
+        display: flex;
+       }
+       .cart22{
+       display: flex;
+       }
+       .fa-wind{
+        font-size: 3rem;
+        margin-top: 3rem;
+        
+       }
+       .cart222{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    
+       }
+       .cart212{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        
+       }
+       .temp{
+        font-size: 3rem;
+        text-align: center;
+        color: #fff;
+       }
+       .humidity{
+        font-size: 1.5rem;
+        color: #fff;
+       }
+       .windspeed{
+        font-size: 1.5rem;
+        color: #fff;
+       }
+       .error{
+        display: none;
+        color: #fff;
+        font-size: 1rem;
+       text-align: left;
+        
+       }
+       .city-name{
+        text-align: center;
+        font-size: 2.5rem;
+        color: #fff;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-weight: 600;
+       }
+    </style>
+     
+</head>
+<body>
+    <div class="container">
+        <div class="card1">
+            <h1>CHECK THE WEATHER!!</h1>
+            <div class="child-cart1">
+             <form>
+              <input type="text" placeholder="Enter city name">
+            </form>
+            <i class="fa-solid fa-magnifying-glass"></i>
+            
+            </div>
+            <h2 class="error">INVALID CITY NAME!!</h2>
+        </div>
+           <div class="card2">
+            <img src="https://sadanandpai.github.io/frontend-mini-challenges/javascript/assets/clouds-TB6f_efC.png" alt="" class="cloud-img">
+            <h2 class="temp"></h2>
+            <p class="city-name"></p>
+            <div class="child-cart2">
+                <div class="cart21">
+                    <div class="cart211"> <img src="humid.png" alt=""></div>
+                      <div class="cart212">
+                        <p class="humidity"></p>
+                        <p style="font-size: 1.2rem; color: #fff;">Humidity</p>
+                      </div>
+                    
+                </div>
+                <div class="cart22">
+                    <div class="cart221"> <i class="fa-solid fa-wind"></i></div>
+                      <div class="cart222">
+                        <p class="windspeed"></p>
+                        <p style="font-size: 1.2rem; color: #fff;">Wind Speed</p>
+                      </div>
+                </div>
+            </div>
+           </div>
+        
+        
+    </div>
+    <script src="Weatherapp.js"></script>
+</body>
+</html>

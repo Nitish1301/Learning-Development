@@ -22,6 +22,7 @@ function asyncTask() {
     setTimeout(() => {
         console.log("Task 1 is done.");
     }, 2000);
+    //yaha settimeout ki andar api call ka function  rakh sakte hai ki jab waha se redponse aaye tab ye code chale iski wajah se aur code ko wait na karna pade
     console.log("Task 2 is running...");
 }
 asyncTask();

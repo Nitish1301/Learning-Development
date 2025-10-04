@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+    <style>
+       body{
+            width: 100vw;
+            height: 100vh;
+            background-color: dimgray;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            overflow: hidden;
+        }
+        .btn1 ,.btn2{
+            /* width: 5rem; */
+           padding: 0.8rem;
+           font-size: 1.3rem;
+           border-radius: 12px;
+        }
+        .inpu{
+            padding: 0.7rem;
+            font-size: 1.6rem;
+            border-radius: 12px;
+            width: 14rem;
+        }
+        .p1 ,.p2{
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <h1>Enter a guess btw 0 to 100</h1>
+    <form>
+        <input type="number" class="inpu" min="0" max="100" required>
+    </form>
+    <div class="btn-div">
+        <button class="btn1">Submit</button>
+        <button class="btn2">Start Game</button>
+    </div>
+    <p class="p1"></p>
+    <p class="p2"></p>
+    <script src="guessnumber.js"></script>
+</body>
+</html>

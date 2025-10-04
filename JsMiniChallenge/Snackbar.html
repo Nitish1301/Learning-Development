@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+      justify-content: center;
+      
+    }
+    .main{
+        display: flex;
+        flex-direction: column;
+        margin-top: 5rem;
+        width: 60%;
+        height: 60%;
+        /* justify-content: center; */
+        align-items: center;
+        gap: 2rem;
+    }
+    select{
+        width: 60%;
+        height: 2.6rem;
+        font-size: 1.2rem;
+        font-weight: 500;
+    }
+    form{
+        width: 60%;
+        
+    }
+   
+      input{
+        padding: 0.6rem;
+        font-size: 1.2rem;
+        font-weight: 500;
+       /* padding-right: 14.4rem; */
+       width: 28rem;
+       
+     }
+     .duration{
+        width: 55%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 6px;
+     }
+     .e{
+        font-size: 1.2rem;
+        font-weight: 500;
+     }
+     .time{
+         font-size: 1.2rem;
+        font-weight: 500;
+     }
+     button{
+        padding: 0.6rem;
+        font-size: 1.2rem;
+        font-weight: 500;
+        border-radius: 7px;
+        background-color: blueviolet;
+         color: #fff;
+     }
+     .snackbar{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+     }
+     .toast-container{
+    position: fixed;
+    display: none;
+     }
+     .tl{
+        left: 1rem;
+        top: 1rem;
+       
+     }
+     .tr{
+        right: 1rem;
+        top: 1rem;
+     }
+     .bl{
+        bottom: 1rem;
+        left: 1rem;
+     }
+     .br{
+        bottom: 1rem;
+        right: 1rem;
+     }
+
+</style>
+<body>
+    <div class="main">
+    <select class="lr">
+        <option value="left">Left</option>
+        <option value="right">Right</option>
+    </select>
+    <select class="tb">
+        <option value="top">Top</option>
+        <option value="bottom">Bottom</option>
+    </select>
+    <select class="mode">
+        <option value="normal">Normal</option>
+        <option value="success">Success</option>
+        <option value="error">Error</option>
+        <option value="warning">Warning</option>
+        <option value="info">Info</option>
+    </select>
+    <form>
+        <input type="text" value="This is a toast message!">
+    </form>
+    <div class="duration">
+        <p class="e">Duration</p>
+       <input type="range" class="slide" min="1" max="10" value="5">
+        <p class="time">5s</p>
+    </div>
+    <button>Show Toast</button>
+    <div class= "toast-container tl"> 
+        <div class="snackbar">
+        <p></p>
+        <h3>This is a toast message!</h3>
+       <i class="fa-solid fa-xmark"></i>
+      </div>
+   </div>
+    <div class=" toast-container tr"> 
+        <div class="snackbar">
+        <p></p>
+        <h3>This is a toast message!</h3>
+       <i class="fa-solid fa-xmark"></i>
+    </div>
+</div>
+    <div class="toast-container bl"> 
+        <div class="snackbar">
+        <p></p>
+        <h3>This is a toast message!</h3>
+       <i class="fa-solid fa-xmark"></i>
+    </div>
+</div>
+    <div class="toast-container br"> 
+        <div class="snackbar">
+        <p></p>
+        <h3>This is a toast message!</h3>
+       <i class="fa-solid fa-xmark"></i>
+    </div>
+</div>
+   
+    </div>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="snackbar.js"></script>
+</body>
+</html>

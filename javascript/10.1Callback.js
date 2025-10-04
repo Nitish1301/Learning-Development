@@ -13,7 +13,7 @@
 // c.Event Loop moves tasks from the queue to the call stack when it is empty.
 
 //ex.1
-console.log("hey");//tis is(hey ,hey2,hey4) is synchronous function and it goes to mainstack box
+console.log("hey");//this is(hey ,hey2,hey4) is synchronous function and it goes to mainstack box
 console.log("hey2");
 setTimeout(()=>{
     console.log("hey3")
@@ -21,7 +21,7 @@ setTimeout(()=>{
 console.log("hey4");
 //mainstack me shuru me sync function hote hai pahle wo print ho jatte hai fir wo side stack se communicate karta hai through event loop fir sidestack se element mainstack me aate hai(jab uska time complete ho jaata hai ya api se response aa jata hai) fir print hote hai
 //ex.2
-console.log("hey");//tis is(hey ,hey2,hey4) is synchronous function and it goes to mainstack box
+console.log("hey");//this is(hey ,hey2,hey4) is synchronous function and it goes to mainstack box
 console.log("hey2");
 setTimeout(()=>{
     console.log("hey3")
@@ -31,7 +31,7 @@ console.log("hey4");
 
 //3.
 //Callbacks and Callback hell(Use Promises or async/await instead of deeply nested callbacks or callback hell)
-//a.Synchronous Callback
+//a.Synchronous Callback 
 function greet(name, callback) {
     console.log("Hello, " + name);
     callback();

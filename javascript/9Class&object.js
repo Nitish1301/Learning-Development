@@ -1,9 +1,10 @@
 //connect with index8 html file
 //Object
+//Copy me acche se notes hai
 let person = {
     name: "Nitish",
     age: 20,
-    greet: function() {
+    greet:()=> {
         console.log("Hello, my name is " + this.name);//this refer to object until it incorrect
     }
 };

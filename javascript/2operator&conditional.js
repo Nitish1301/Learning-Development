@@ -36,6 +36,58 @@ console.log(x < 20);   // true
 console.log(x >= 10);  // true
 console.log(x <= 9);   // false
 
+//4.Ternary operator
+//Sytax. (Condition ? true : false).  ->if condition is true then true side side print if condition is false then false side print
+let gender ='F'
+const username = `${gender=='F' ? 'She' : 'He'} is a college student`;  //its only valid for one case lower or upper (f)
+const usernamee = `${gender.toLowerCase()=='f' ? 'She' : 'He'} is a college student`;  //it valid for both lower and upper case if gender are in capital letter then it also valid
+console.log(username); //She is a college student
+console.log(usernamee);
+
+//example with zer(0) ->0 is falsy value
+let result = 0 ? 'a' :'b';
+console.log(result);  //b
+
+
+
+//Method in operator
+
+//a.Math.sqrt(x)
+// Math is inside window object in browser and all operator function inside math object
+console.log(Math.sqrt(16))   //4
+
+//b.Math.pow(x,y) ->it calculate power of no.
+console.log(Math.pow(2,6))   //64(2 ki power 6)    
+console.log(2**6)   //64(2 ki power 6)  
+
+//c.Math.floor(x)
+console.log(Math.floor(2.43637))    //2(remove decimal)
+console.log(Math.floor(-2.43637))    //-3
+
+//d.Math.ceil()
+console.log(Math.ceil(2.01))   //3(increse number if decimal are present)
+console.log(Math.ceil(2))   //2(increse number)
+console.log(Math.ceil(-2.43637))    //-2
+
+//e.Math.round()->it give closest number to decimal
+console.log(Math.round(2.6)) //3
+console.log(Math.round(2.5)) //3
+console.log(Math.round(2.4)) //2
+console.log(Math.round(-2.5)) //-2
+console.log(Math.round(-2.9)) //-3
+
+//f.[Imp] Math.random()->for random number
+console.log(Math.random()) //->it give random no in every time but it give no. in decimal btw 0 to 1
+   //so lets generate real no.
+   //it give random no. from  1 to 9 because i multiply by 10
+  console.log(Math.floor(Math.random()*10)) //it generate rela no. like 1,2,3,4 but it generate no. from 1 to 9 because i multiply by 10 if i multiply by 100 then random number come from 10 to 99
+   //it give random no. from 10 to 99 because i multiply by 100
+  console.log(Math.floor(Math.random()*100)) //it generate rela no. like 1,2,3,4 but it generate no. from 10 to 99
+   //it give random no. from 10 to 20
+  console.log( Math.floor(Math.random() * (20 - 10 + 1)) + 10) 
+
+
+
 //4.Logical operator
 let isSunny = true;
 let isWarm = false;
